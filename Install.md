@@ -96,3 +96,12 @@ There are some trace files in the *traces* directory of the cloned repository. T
     (...)
 
 To understand this output, take a look at [[pj_dump]] output description.
+
+### Ubuntu cmake configuration problems
+
+In some Ubuntu releases with an old version of cmake you might experience this error:
+
+    CMake Error at CMakeLists.txt:18 (cmake_policy):
+    Policy "CMP0050" is not known to this version of CMake.
+
+That error prevents you from generating the makefiles. As a workaround, comment the line 18 of the `CMakeLists.txt` file.
