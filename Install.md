@@ -11,17 +11,16 @@ under the [GNU General Public Licence
 composed of:
 
 * the Paje library (libpaje.so)
-* the space-time visualization interface ([[pajeng]])
-* and associated tools ([[pj_dump]] and [[pj_validate]])
+* and associated tools ([[pj_dump]])
 
 ### Dependecies
 
-This package list is from a Linux Ubuntu 12.04 installation. Your
+This package list is from a debian testing installation (as of August 2016). Your
 installation might have packages with different names. Adapt
-accordingly, considering that you'll need git, cmake, a C/C++
-compiler, qt4 (with OpenGL support), boost and glut.
+accordingly, considering that you'll need git, cmake, a decent version of C/C++
+compiler, and boost.
 
-    sudo apt-get install git cmake build-essential libqt4-dev libboost-dev freeglut3-dev
+    sudo apt-get install git cmake build-essential libboost-dev
 
 ### Compile and Install
 
@@ -77,7 +76,7 @@ The contents of /tmp/PajeNG/ when PajeNG is configured with this command are:
     /tmp/PajeNG/lib/libpaje.so.1
     /tmp/PajeNG/lib/libpajeutils.so.1.0
 
-Note the presence of **[[pajeng]]**, **[[pj_dump]]** and **[[pj_validate]]** binaries  that were installed.
+Note the presence of the **[[pj_dump]]** binary that was installed.
 
 ### Test
 
