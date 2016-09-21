@@ -15,12 +15,12 @@ composed of:
 
 ### Dependecies
 
-This package list is from a debian testing installation (as of August 2016). Your
-installation might have packages with different names. Adapt
-accordingly, considering that you'll need git, cmake, a decent version of C/C++
-compiler, and boost.
+This package list is from a debian testing installation (as of August 2016).
+Your installation might have packages with different names. Adapt accordingly,
+considering that you'll need git, cmake, and a C++ compiler supporting the
+C++11 standard.
 
-    sudo apt-get install git cmake build-essential libboost-dev
+    sudo apt-get install git cmake build-essential
 
 ### Compile and Install
 
