@@ -42,42 +42,6 @@ cloned repository and you want to install everything in /tmp/PajeNG/):
      make ;
      make install
 
-The contents of /tmp/PajeNG/ when PajeNG is configured with this command are:
-
-    $ find /tmp/PajeNG/
-    /tmp/PajeNG/
-    /tmp/PajeNG/include
-    /tmp/PajeNG/include/PajeEventDecoder.h
-    /tmp/PajeNG/include/PajeSimulator.h
-    /tmp/PajeNG/include/PajeEventDefinition.h
-    /tmp/PajeNG/include/PajeObject.h
-    /tmp/PajeNG/include/PajeData.h
-    /tmp/PajeNG/include/PajeColor.h
-    /tmp/PajeNG/include/PajeEntity.h
-    /tmp/PajeNG/include/PajeComponent.h
-    /tmp/PajeNG/include/PajeProtocols.h
-    /tmp/PajeNG/include/PajeThreadReader.h
-    /tmp/PajeNG/include/PajeFileReader.h
-    /tmp/PajeNG/include/PajeContainer.h
-    /tmp/PajeNG/include/PajeEvent.h
-    /tmp/PajeNG/include/PajeType.h
-    /tmp/PajeNG/bin
-    /tmp/PajeNG/bin/pajeng
-    /tmp/PajeNG/bin/pj_dump
-    /tmp/PajeNG/bin/pj_validate
-    /tmp/PajeNG/lib
-    /tmp/PajeNG/lib/libpaje.so
-    /tmp/PajeNG/lib/libpaje.so.1.0
-    /tmp/PajeNG/lib/libpajeutils.so.1
-    /tmp/PajeNG/lib/libpajeutils.so
-    /tmp/PajeNG/lib/pkgconfig
-    /tmp/PajeNG/lib/pkgconfig/libpajeutils.pc
-    /tmp/PajeNG/lib/pkgconfig/libpaje.pc
-    /tmp/PajeNG/lib/libpaje.so.1
-    /tmp/PajeNG/lib/libpajeutils.so.1.0
-
-Note the presence of the **[[pj_dump]]** binary that was installed.
-
 ### Test
 
 There are some trace files in the *traces* directory of the cloned repository. To check if everything is working, you may pj_dump the contents of one of these files:
