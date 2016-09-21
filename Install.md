@@ -67,4 +67,4 @@ In some Ubuntu releases with an old version of cmake you might experience this e
     CMake Error at CMakeLists.txt:18 (cmake_policy):
     Policy "CMP0050" is not known to this version of CMake.
 
-That error prevents you from generating the makefiles. As a workaround, comment the line 18 of the `CMakeLists.txt` file.
+That error prevents you from generating the makefiles. As a workaround, comment the defining the cmake policy in the `CMakeLists.txt` file.
