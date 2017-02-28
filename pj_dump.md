@@ -1,17 +1,30 @@
-Running `pj_dump --help` gives you a good overview of what the tool does. Here's what you'd get:
+Running `pj_dump --help` gives you a good overview of what the tool does. Here's what you'd get (as of February 2017):
 
-     $ pj_dump --help
-     Usage: pj_dump [OPTION...] [FILE]
-     Dumps FILE, or standard input, in a CSV-like textual format
-
-       -a, --stop-at=TIME         Stop the trace simulation at TIME
-       -e, --end=END              Dump ends at timestamp END (instead of EOF)
-       -n, --no-strict            Support old field names in event definitions
-       -s, --start=START          Dump starts at timestamp START (instead of 0)
-       -z, --ignore-incomplete-links   Ignore incomplete links (not recommended)
-       -?, --help                 Give this help list
-           --usage                Give a short usage message
-
+    $ pj_dump --help
+    Usage: pj_dump [OPTION...] [FILE]
+    Dumps FILE, or standard input, in a CSV-like textual format
+    
+      -a, --stop-at=TIME         Stop the trace simulation at TIME
+      -c, --container            Print container hierarchy in stdout
+      -d, --dot                  Print type hierarchy in dot format in stdout
+      -e, --end=END              Dump ends at timestamp END (instead of EOF)
+          --entity-hierarchy=FILE   Output the entity hierarchy to FILE (CSV)
+      -f, --flex                 Use flex-based file reader
+      -h, --header               Print CSV header with column names
+      -i, --no-imbrication       No imbrication levels (push and pop become sets)
+      -l, --float-precision=PRECISION
+                                 Precision of floating point numbers
+      -n, --no-strict            Support old field names in event definitions
+      -p, --probabilistic=TYPENAME   Dump global states based on TYPENAME
+      -q, --quiet                Do not dump, only simulate
+      -s, --start=START          Dump starts at timestamp START (instead of 0)
+      -t, --time                 Print number of seconds to simulate input
+          --type-hierarchy=FILE  Output the type hierarchy to FILE (CSV)
+      -u, --user-defined         Dump user-defined fields
+      -z, --ignore-incomplete-links   Ignore incomplete links (not recommended)
+      -?, --help                 Give this help list
+          --usage                Give a short usage message
+      -v, --version              Print version of this binary
 
     Mandatory or optional arguments to long options are also mandatory or optional
     for any corresponding short options.
